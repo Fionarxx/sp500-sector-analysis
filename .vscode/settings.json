@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "sp_500",
+            "database": "${workspaceFolder:sp500_project}/data/sp500.db"
+        }
+    ]
+}

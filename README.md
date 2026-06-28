@@ -1,3 +1,5 @@
+# S&P 500 Sector Profitability and Capital Efficiency Analysis
+
 ---
 
 ## How to Run
@@ -18,7 +20,7 @@ This downloads the raw CSVs from GitHub, merges and engineers the features, and 
 
 **3. Run the SQL analysis**
 
-Open `data/sp500.db` in VS Code using the SQLTools extension. Open `sql/analysis.sql`, highlight each query block and press `Cmd+E` (Mac) or `Ctrl+E` (Windows) to run it.
+Open `data/sp500.db` in VS Code using the SQLTools extension. Open `sql/analysis.sql`, highlight each query block and press `Cmd+E` to run it. Export as needed in desired format.
 
 ---
 
@@ -52,3 +54,9 @@ Open `data/sp500.db` in VS Code using the SQLTools extension. Open `sql/analysis
 ## Licence
 
 Code: MIT. Data: [Open Data Commons PDDL](http://opendatacommons.org/licenses/pddl/1.0/).
+
+---
+
+## Author
+
+Fiona ~ Experimenting with SQL
