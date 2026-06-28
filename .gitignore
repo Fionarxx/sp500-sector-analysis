@@ -1,0 +1,20 @@
+# Database files (binary, regenerated from setup_database.py)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS junk
+.DS_Store
+
+# VS Code settings (keep this out unless you want to share your editor config)
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Exported query results (optional - remove this line if you DO want to track your exports)
+# Uncomment below if you want to keep analysis1.csv etc out of the repo too
+# *.csv
